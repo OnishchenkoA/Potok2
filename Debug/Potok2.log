@@ -1,0 +1,3 @@
+﻿  Potok2.cpp
+c:\users\пользователь\documents\visual studio 2015\projects\potok2\potok2\potok2.cpp(40): error C2653: thread: не является именем класса или пространства имен
+c:\users\пользователь\documents\visual studio 2015\projects\potok2\potok2\potok2.cpp(40): error C3861: hardware_concurrency: идентификатор не найден
